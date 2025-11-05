@@ -1,5 +1,8 @@
+// ignore_for_file: unused_import
+
 import 'package:flutter/material.dart';
-import 'package:remake_tcc/Screens/telaInicial.dart';
+import 'package:remake_tcc/Screens/tela_inicial.dart';
+import 'package:remake_tcc/Screens/tela_login.dart';
 
 void main() {
   runApp(const MyApp());
@@ -8,7 +11,6 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -16,7 +18,7 @@ class MyApp extends StatelessWidget {
       title: 'Flutter Demo',
       theme: ThemeData(
       ),
-      home: const TelaInicial(),
+      home: const TelaLogin(),
     );
   }
 }
